@@ -635,7 +635,7 @@ export default function App() {
           </span>
           <a
             className="icon-button"
-            href="https://github.com/adrielconde/price-ai"
+            href="https://github.com/adrielconde9/price-ai"
             target="_blank"
             rel="noreferrer"
             aria-label="View source on GitHub"

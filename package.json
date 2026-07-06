@@ -2,10 +2,10 @@
   "name": "price-ai",
   "version": "0.1.0",
   "description": "A polished interactive simulator for comparing AI provider costs and subscription, usage, token, outcome-based, and hybrid pricing models.",
-  "homepage": "https://adrielconde.github.io/price-ai/",
+  "homepage": "https://adrielconde9.github.io/price-ai/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/adrielconde/price-ai.git"
+    "url": "https://github.com/adrielconde9/price-ai.git"
   },
   "author": "Adriel Conde",
   "license": "MIT",
